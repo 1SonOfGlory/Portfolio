@@ -5,8 +5,8 @@ import './home-projects.css';
 import {DecisionVisual, ImprintVisual, KasaVisual} from './ProjectVisuals';
 
 const featured = [
- {name:'DecisionLens',label:'EXPLAINABLE MACHINE LEARNING',title:'Beyond a prediction. A path forward.',description:'Exploring how an admissions prediction can become understandable, cost-aware alternatives for an applicant.',url:'/research/decisionlens',kind:'decision',visual:<DecisionVisual/>},
- {name:'The Representational Imprint',label:'LANGUAGE-MODEL RESEARCH · IN PROGRESS',title:'What survives an AI correction?',description:'Separating weaker associations from a changed pattern—and studying what happens when training continues.',url:'/research/representational-imprint',kind:'imprint',visual:<ImprintVisual/>},
+ {name:'DecisionLens',label:'EXPLAINABLE MACHINE LEARNING',title:'When an AI says no, what comes next?',description:'Exploring useful explanations for applicants and reviewers: what might change, what is realistic, and what a model cannot promise.',url:'/research/decisionlens',kind:'decision',visual:<DecisionVisual/>},
+ {name:'The Representational Imprint',label:'LANGUAGE-MODEL RESEARCH · IN PROGRESS',title:'What survives an AI correction?',description:'Could old biases reappear like earlier writing on a reused manuscript? Studying whether AI corrections last through further training.',url:'/research/representational-imprint',kind:'imprint',visual:<ImprintVisual/>},
  {name:'Kasa AI',label:'ACCESSIBLE AI · INTERACTIVE DEMO',title:'Good support. In your own language.',description:'Voice-first customer care designed for familiar languages and basic phones, without mobile internet on the caller’s phone.',url:'/products/kasa-ai',kind:'kasa',visual:<KasaVisual/>}
 ];
 
