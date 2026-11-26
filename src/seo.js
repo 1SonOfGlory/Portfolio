@@ -1,4 +1,4 @@
-import {aboutParagraphs} from './about-copy.js';
+import {aboutParagraphs,researchInterests,researchQuestions,broaderInterests} from './about-copy.js';
 import {projects} from './content.js';
 
 export const siteUrl='https://jabessomaneportfolio.vercel.app';
@@ -10,8 +10,8 @@ export const profile={
   sameAs:['https://github.com/1SonOfGlory','https://www.linkedin.com/in/jabess-omane-75919b225/']
 };
 export const pages={
-  '/':{title:'Jabess Omane | AI Research Engineer & digital_griot',heading:'Jabess Omane',description:profile.description,paragraphs:['I’m Jabess Omane. I work on explainable machine learning and AI safety, and write as digital_griot.',...projects.map(p=>p.title+': '+p.detail)]},
-  '/about':{title:'About Jabess Omane | digital_griot',heading:'About Jabess Omane',description:profile.description,paragraphs:aboutParagraphs},
+  '/':{title:'Jabess Omane | AI Research Engineer & digital_griot',heading:'Jabess Omane',description:profile.description,paragraphs:['I’m Jabess Omane. I work on explainable machine learning and AI safety, and write as digital_griot.',researchInterests,researchQuestions,broaderInterests,...projects.map(p=>p.title+': '+p.detail)]},
+  '/about':{title:'About Jabess Omane | digital_griot',heading:'About Jabess Omane',description:profile.description,paragraphs:[...aboutParagraphs,researchInterests,researchQuestions,broaderInterests,"BTech in Mechatronics Engineering, Koforidua Technical University, 2021–2024. First Class Honours."]},
   '/research':{title:'Research & Projects | Jabess Omane',heading:'Research and projects',description:'Research by Jabess Omane in explainable machine learning and AI safety.',paragraphs:projects.map(p=>p.title+': '+p.detail)}
 };
 projects.forEach((p,i)=>{pages[p.path]={title:p.title+' | Jabess Omane',heading:p.title,description:p.desc,paragraphs:[p.type,p.detail,p.tags]};});
