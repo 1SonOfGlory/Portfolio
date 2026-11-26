@@ -4,6 +4,10 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/research/explainable-credit-risk",
+      "destination": "/research/explainable-credit-risk/index.html"
+    },
+    {
       "source": "/about",
       "destination": "/about/index.html"
     },
@@ -14,10 +18,6 @@
     {
       "source": "/research/representational-imprint",
       "destination": "/research/representational-imprint/index.html"
-    },
-    {
-      "source": "/products/kasa-ai",
-      "destination": "/products/kasa-ai/index.html"
     },
     {
       "source": "/research/decisionlens",
@@ -63,6 +63,16 @@
   "redirects": [
     {
       "source": "/research/hexai",
+      "destination": "/research",
+      "permanent": true
+    },
+    {
+      "source": "/products/kasa-ai",
+      "destination": "/research",
+      "permanent": true
+    },
+    {
+      "source": "/research/kasa-ai",
       "destination": "/research",
       "permanent": true
     }
