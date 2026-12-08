@@ -12,6 +12,22 @@
       "destination": "/about/index.html"
     },
     {
+      "source": "/education",
+      "destination": "/education/index.html"
+    },
+    {
+      "source": "/library",
+      "destination": "/library/index.html"
+    },
+    {
+      "source": "/journal",
+      "destination": "/journal/index.html"
+    },
+    {
+      "source": "/credentials",
+      "destination": "/credentials/index.html"
+    },
+    {
       "source": "/research",
       "destination": "/research/index.html"
     },

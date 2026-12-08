@@ -12,7 +12,9 @@ for(const [path,page] of Object.entries(pages)){
   const schema=JSON.parse(html.match(/<script id="profile-schema" type="application\/ld\+json">(.*?)<\/script>/s)[1]);
   assert.equal(schema['@graph'][0].name,'Jabess Omane');
   assert.equal(schema['@graph'][2].url,siteUrl+path);
+  if(path==='/about')assert.equal(schema['@graph'][2].mainEntity['@id'],siteUrl+'/#jabess-omane');
+  assert.ok(html.includes('og:image:alt'),path+' social image description');
   assert.ok(sitemap.includes(`<loc>${siteUrl+path}</loc>`),path+' in sitemap');
 }
 assert.ok((await readFile('dist/robots.txt','utf8')).includes('Sitemap: '+siteUrl+'/sitemap.xml'));
-console.log('Validated all 8 static pages, JSON-LD, canonicals, verification tag, email privacy, robots.txt and sitemap.');
+console.log(`Validated all ${Object.keys(pages).length} static pages, JSON-LD, canonicals, verification tag, email privacy, robots.txt and sitemap.`);
