@@ -6,11 +6,11 @@ export const profile={
   '@type':'Person','@id':siteUrl+'/#jabess-omane',name:'Jabess Omane',alternateName:'digital_griot',
   url:siteUrl+'/',email:'omanijabess47@gmail.com',jobTitle:'AI Research Engineer',
   description:'Research and writing by Jabess Omane. Explainable machine learning and AI safety, based in Accra, Ghana.',
-  image:siteUrl+'/assets/portrait.png',
+  image:siteUrl+'/assets/jabess-speaking-2026.jpeg',
   sameAs:['https://github.com/1SonOfGlory','https://www.linkedin.com/in/jabess-omane-75919b225/']
 };
 export const pages={
-  '/':{title:'Jabess Omane | AI Research Engineer & digital_griot',heading:'Jabess Omane',description:profile.description,paragraphs:['I’m Jabess Omane. I work on explainable machine learning and AI safety, and write as digital_griot.',researchInterests,researchQuestions,broaderInterests,...projects.map(p=>p.title+': '+p.detail)]},
+  '/':{title:'Jabess Omane | AI Research Engineer & digital_griot',heading:'Jabess Omane',description:profile.description,paragraphs:['I study how AI systems explain their decisions, how those explanations affect people, and whether reported improvements hold up under closer testing.',researchInterests,researchQuestions,broaderInterests,...projects.map(p=>p.title+': '+p.detail)]},
   '/about':{title:'About Jabess Omane | digital_griot',heading:'About Jabess Omane',description:profile.description,paragraphs:[...aboutParagraphs,researchInterests,researchQuestions,broaderInterests,"BTech in Mechatronics Engineering, Koforidua Technical University, 2021–2024. First Class Honours."]},
   '/research':{title:'Research & Projects | Jabess Omane',heading:'Research and projects',description:'Research by Jabess Omane in explainable machine learning and AI safety.',paragraphs:projects.map(p=>p.title+': '+p.detail)}
 };
